@@ -128,3 +128,105 @@ PAGES = (
           ('Lã mineral substitui a vedação?', 'Preenchimento e vedação têm funções diferentes. As juntas, o perímetro e as passagens precisam considerar o sistema especificado.')),
          ('drywall-em-sao-paulo', 'divisoria-de-drywall-para-escritorio-em-sao-paulo', 'forro-de-gesso-em-sao-paulo')),
 )
+
+
+@dataclass(frozen=True)
+class BuyingGuide:
+    heading: str
+    intro: str
+    points: tuple[tuple[str, str], ...]
+    faq: tuple[tuple[str, str], ...]
+
+
+BUYING_GUIDES = {
+    'gesseiro-em-sao-paulo': BuyingGuide(
+        'Como comparar orçamentos de gesso',
+        'Antes de decidir pelo valor total, verifique se as propostas partem das mesmas medidas, do mesmo acabamento e das mesmas condições de obra. Essa conferência é especialmente importante em reformas com forro antigo ou com trabalho dividido entre várias equipes.',
+        (('Defina onde a obra começa', 'Em uma reforma, informe se existe forro, sanca ou revestimento que será mantido. Fotos dos encontros com paredes, portas e armários ajudam a separar o que será removido do que receberá o novo acabamento.'),
+         ('Combine a etapa de entrega', 'Peça que a proposta indique se o trabalho termina com juntas tratadas, preparo para pintura ou outra etapa específica. Combine também quem ficará responsável por luminárias, elétrica e retirada de resíduos.')),
+        (('Quanto custa contratar um gesseiro em São Paulo?', 'O custo muda com o serviço, a altura, o acesso e os detalhes de acabamento. Para estimar, envie o bairro, as áreas da obra e fotos da situação atual.'),
+         ('Dá para começar o orçamento sem planta?', 'Sim. Fotos, medidas aproximadas e uma referência do acabamento permitem uma avaliação inicial. A equipe informa se precisa confirmar medidas no local antes de fechar a proposta.'),
+         ('Posso pedir forro e sanca na mesma proposta?', 'Sim. Informe quais ambientes terão forro, sanca ou ambos. O escopo deve identificar separadamente os recortes, as instalações e o acabamento previsto.')),
+    ),
+    'drywall-em-sao-paulo': BuyingGuide(
+        'O que verificar antes de fechar a parede',
+        'O drywall é uma composição de perfis, chapas e acabamento. Antes de fechar a parede, é o momento de decidir o que ela precisa suportar, quais instalações vão passar por dentro e se existe alguma exigência de privacidade entre as salas.',
+        (('Informe o uso dos dois lados', 'Um dormitório ao lado de uma sala, um consultório e um depósito pedem soluções diferentes. Descreva a rotina de uso, pontos com umidade e locais onde peças ou equipamentos serão fixados.'),
+         ('Compare propostas pelo sistema completo', 'Confira se estão definidos altura, estrutura, chapas, tratamento das juntas e reforços. Se o preço incluir isolamento, peça que a proposta descreva o preenchimento e a vedação prevista.')),
+        (('Quanto custa o drywall por m² em São Paulo?', 'O valor depende de altura, chapas, perfis, reforços e acabamento. Uma parede simples e uma divisória com portas, instalações e isolamento podem ter custos diferentes mesmo com a mesma área.'),
+         ('Dá para prever tomadas e passagem de cabos?', 'Sim. Envie o layout com os pontos elétricos e os equipamentos antes de aprovar a montagem. A execução deve ser coordenada com a equipe responsável pelas instalações.'),
+         ('A montagem pode acontecer com o imóvel em uso?', 'A viabilidade depende de acesso, circulação e da área que precisa ficar livre. Informe a rotina do imóvel para que a equipe avalie se dá para organizar a obra por etapas.')),
+    ),
+    'forro-de-gesso-em-sao-paulo': BuyingGuide(
+        'Como planejar o teto antes da instalação',
+        'A definição do forro começa pelo que já existe acima e ao redor do teto. Uma proposta clara considera vigas, dutos, janela, marcenaria e a posição das luminárias antes de escolher a altura do rebaixamento e o desenho final.',
+        (('Decida como a iluminação entra no desenho', 'Plafons, spots e perfis pedem recortes diferentes. Mostre a planta ou as referências e marque os pontos que deverão ficar alinhados com bancadas, mesas ou painéis.'),
+         ('Preveja acesso ao que fica escondido', 'Se houver equipamento ou ponto que precise de manutenção, essa passagem deve ser planejada antes de fechar o teto. Confirme no orçamento quem fará os recortes e o acabamento dessas aberturas.')),
+        (('Quanto custa instalar forro de gesso?', 'Área, altura, recortes, perímetro e acabamento influenciam a proposta. Envie fotos e medidas e diga se você pretende usar acabamento liso, tabicado ou combinado com sanca.'),
+         ('Posso orçar apenas um cômodo?', 'Pode. Informe o cômodo e fotografe o encontro do teto com os ambientes vizinhos para avaliar como será a transição de acabamento.'),
+         ('Pintura e luminárias entram no orçamento?', 'Veja o que consta na proposta. O escopo deve indicar a etapa de entrega do forro e quais serviços complementares, se houver, fazem parte da contratação.')),
+    ),
+    'sanca-de-gesso-em-sao-paulo': BuyingGuide(
+        'Como transformar a referência em um projeto viável',
+        'Uma foto mostra o efeito desejado, mas a execução depende da altura do teto, da abertura da sanca e do espaço para equipamentos. Vale alinhar esses detalhes antes de escolher a largura e o traçado do desenho.',
+        (('Escolha o que a luz precisa fazer', 'Se a intenção for luz indireta, indique quais superfícies você quer iluminar. Se a sanca vai conviver com spots ou pendentes, marque os pontos na planta para decidir onde o desenho começa e termina.'),
+         ('Verifique o teto e a marcenaria', 'Cortinas, armários altos e dutos podem alterar o perímetro. Envie fotos dos encontros com paredes e janelas para avaliar como a sanca pode ser executada sem comprometer a composição.')),
+        (('Como é calculado o orçamento de uma sanca?', 'Além da extensão do desenho, contam o perfil, os recortes e o acesso. Envie medidas aproximadas e indique se o pedido envolve apenas a sanca ou também o forro.'),
+         ('A sanca pode ser instalada em um teto existente?', 'Depende da estrutura disponível e do espaço para fixação e instalações. Fotos do teto atual ajudam na análise inicial.'),
+         ('Quem instala a fita de LED e a fonte?', 'Combine essa responsabilidade na proposta. Informe se já existe um projeto de elétrica ou se você precisa alinhar essa etapa com outro profissional.')),
+    ),
+    'forro-de-gesso-para-apartamento-em-sao-paulo': BuyingGuide(
+        'O que alinhar antes de agendar a reforma',
+        'Uma obra em apartamento precisa caber na rotina dos moradores e nas regras do edifício. Diga se a unidade estará habitada, quais cômodos podem ser liberados juntos e se existe restrição para entrega de material.',
+        (('Comece pelos cômodos e pelas interferências', 'Marque na planta os ambientes que receberão forro. Mostre vigas, janelas, pontos de ar-condicionado e armários altos para avaliar onde o teto pode ficar contínuo e onde a transição precisa ser prevista.'),
+         ('Defina a ordem com os demais profissionais', 'Combine o momento da elétrica, da climatização e da marcenaria. Uma vez definido o desenho do teto, confirme os recortes e os pontos de acesso antes do fechamento.')),
+        (('Dá para fazer o forro de um apartamento habitado?', 'Depende do acesso e das áreas que podem ficar isoladas durante a montagem. Informe a rotina da unidade e as regras do prédio para avaliar a execução por ambiente.'),
+         ('O que muda o preço entre sala e apartamento inteiro?', 'A área influencia o valor, mas transições entre cômodos, recortes, acesso de materiais e detalhes de acabamento também entram na proposta.'),
+         ('Posso enviar a planta do condomínio para começar?', 'Sim. Envie a planta, informe os cômodos desejados e acrescente fotos recentes. Assim a equipe consegue comparar o desenho com a condição atual da unidade.')),
+    ),
+    'forro-de-gesso-tabicado-em-sao-paulo': BuyingGuide(
+        'O que define uma linha de sombra uniforme',
+        'O efeito visual depende do alinhamento do perímetro e da forma como o forro encontra paredes, nichos e painéis. Como o recuo fica aparente, vale olhar para esses encontros antes de escolher a composição.',
+        (('Confirme as bordas do ambiente', 'Mostre paredes fora de esquadro, mudanças de altura e encontros com marcenaria. Esses pontos ajudam a decidir onde o recuo pode continuar e onde precisa de outro detalhe.'),
+         ('Alinhe o detalhe com iluminação e pintura', 'A iluminação rasante destaca tanto o efeito quanto as transições do teto. Informe a posição dos pontos de luz e combine como ficam o perfil perimetral e a superfície na entrega.')),
+        (('Forro tabicado custa mais que forro liso?', 'Depende do perímetro, do perfil e dos encontros que precisam ser resolvidos. Compare propostas que incluam os mesmos recortes, materiais e etapa de acabamento.'),
+         ('Tabica e sanca produzem o mesmo efeito?', 'A tabica separa visualmente o forro da parede. A sanca é um desenho do teto que pode trabalhar a luz indireta. Os dois detalhes podem coexistir quando previstos no projeto.'),
+         ('Posso orçar pelo desenho da planta?', 'Sim. Envie a planta e indique quais paredes receberão o detalhe. Fotos do perímetro e a altura aproximada ajudam a avaliar interferências.')),
+    ),
+    'cortineiro-de-gesso-com-led-em-sao-paulo': BuyingGuide(
+        'O que decidir antes de fechar o nicho',
+        'O cortineiro precisa acomodar a cortina em movimento e permitir acesso aos componentes do LED. Definir trilho, tecido e posição da luz antes da execução evita um nicho apertado ou difícil de manter.',
+        (('Confira trilhos, tecido e janela', 'Informe se haverá uma ou mais camadas de tecido, se a cortina é motorizada e quanto espaço existe junto à janela. Veja também se maçanetas, armários ou persianas limitam o recuo.'),
+         ('Combine a instalação do LED', 'Mostre de onde quer que a luz venha e confirme onde ficarão a fonte e a alimentação. A proposta precisa dizer se contempla só o nicho em gesso ou também as etapas complementares.')),
+        (('Consigo fazer cortineiro em forro que já existe?', 'A viabilidade depende da estrutura existente e do espaço junto à janela. Envie fotos do teto, da parede e do trilho atual para uma primeira análise.'),
+         ('O que influencia o valor de um cortineiro com LED?', 'Comprimento, formato do nicho, adaptação do forro e serviços de elétrica influenciam o custo. Indique quais componentes você já tem e quais quer orçar.'),
+         ('Posso prever manutenção sem abrir o gesso?', 'O acesso à fonte e aos componentes deve ser definido antes da montagem. Combine essa solução com a equipe de elétrica e com quem vai executar o nicho.')),
+    ),
+    'divisoria-de-drywall-para-escritorio-em-sao-paulo': BuyingGuide(
+        'Como conciliar obra e rotina do escritório',
+        'O layout só funciona bem se considerar como as pessoas circulam e usam as salas. Antes de orçar, identifique portas, cabeamento, mobiliário e quais áreas podem ser liberadas durante a montagem.',
+        (('Separe as exigências de cada sala', 'Uma sala de reunião, um consultório e uma área administrativa podem pedir níveis diferentes de privacidade. Mostre os encontros com o forro, as portas e as passagens existentes para orientar a composição.'),
+         ('Libere a obra em uma sequência viável', 'Informe horários de atendimento, condições do elevador e áreas que precisam continuar funcionando. Defina por onde entram os materiais e quando cada ambiente pode ser isolado.')),
+        (('Quanto custa dividir um escritório com drywall?', 'Área, altura, vãos de portas, pontos elétricos e composição acústica entram na avaliação. Envie o layout para deixar claro quantas divisórias e salas precisam ser feitas.'),
+         ('Dá para montar sem fechar o escritório inteiro?', 'Em alguns casos, dá para organizar por setores. Informe a circulação e os horários disponíveis para que a equipe avalie se o cronograma comporta essa divisão.'),
+         ('A proposta pode incluir reforços para TV ou armários?', 'Informe as posições e as cargas previstas. A necessidade de reforços e o que estará incluído na montagem precisam ser definidos antes de fechar as chapas.')),
+    ),
+    'drywall-para-lojas-em-sao-paulo': BuyingGuide(
+        'O que colocar no briefing da unidade',
+        'O orçamento de uma loja precisa conversar com o projeto, as regras do imóvel e a data de abertura. Uma boa primeira mensagem informa o endereço, o padrão da rede e quais etapas dependem da montagem em drywall.',
+        (('Traga os desenhos que afetam a montagem', 'Envie planta, cortes do teto e manual da franquia, quando houver. Marque áreas com expositores pesados, painéis de comunicação, portas técnicas e pontos de acesso a instalações.'),
+         ('Mostre os marcos da implantação', 'Informe quando começam elétrica, climatização e mobiliário e qual é a data pretendida para abrir. Em shopping, verifique também os horários de carga, acesso e execução permitidos.')),
+        (('Vocês atendem lojas em shopping?', 'A equipe avalia a localização, o escopo e as condições de entrada e montagem de cada ponto. Envie o regulamento de obra do shopping, quando tiver.'),
+         ('O que pode mudar o prazo de uma obra comercial?', 'Liberação de acesso, disponibilidade de outras equipes, área a montar e aprovação dos detalhes influenciam o cronograma. Informe a data de abertura desde o primeiro contato.'),
+         ('Posso pedir proposta com base no manual da franquia?', 'Sim. Envie o manual junto da planta da unidade. O manual indica o padrão da rede, e a planta mostra como ele se aplica ao imóvel específico.')),
+    ),
+    'parede-de-drywall-com-isolamento-acustico-em-sao-paulo': BuyingGuide(
+        'Como descrever o problema para chegar à solução',
+        'Comece pelo som que quer reduzir e pelos ambientes envolvidos. Uma composição útil para conversas entre salas pode não resolver um ruído que passa pelo corredor, pelo forro ou por aberturas ao redor da divisória.',
+        (('Mapeie os caminhos do som', 'Fotografe as duas faces da parede ou do vão, as portas e o encontro com o teto. Diga se o barulho é contínuo ou aparece em horários e usos específicos, como reuniões ou funcionamento de equipamentos.'),
+         ('Peça que a proposta detalhe a composição', 'Confira as chapas, o tipo de preenchimento e o cuidado com a vedação de juntas e passagens. Pergunte também quais interfaces serão avaliadas e quais ficam fora do serviço.')),
+        (('Isolamento acústico e redução do eco são a mesma coisa?', 'O isolamento trata a passagem de som entre ambientes. O tratamento do eco trata o som dentro do próprio cômodo. Explique qual incômodo você quer resolver para direcionar a análise.'),
+         ('Dá para melhorar uma parede existente?', 'Pode ser possível, dependendo da estrutura existente e das frestas. Fotos, planta e a descrição do ruído ajudam a avaliar se vale intervir na parede ou também nas interfaces.'),
+         ('Quanto custa uma parede de drywall com isolamento?', 'Área, acesso, número de chapas, preenchimento e vedação alteram o escopo. Envie as medidas e o motivo do pedido para a proposta considerar as condições do imóvel.')),
+    ),
+}
