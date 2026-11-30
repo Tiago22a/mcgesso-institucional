@@ -201,12 +201,31 @@ for group, (label, title, description, image) in GROUPS.items():
     }
     render(title, description, description, path, image, body, [('Início', '/'), (label, path)], [collection])
 
+# Dates of the last significant published update for each URL.
+LAST_MODIFIED = {
+    '/': '2026-11-30',
+    '/servicos/': '2026-11-30',
+    '/solucoes/': '2026-11-30',
+    '/servicos/gesseiro-em-sao-paulo/': '2026-11-30',
+    '/servicos/drywall-em-sao-paulo/': '2026-11-30',
+    '/servicos/forro-de-gesso-em-sao-paulo/': '2026-11-30',
+    '/servicos/sanca-de-gesso-em-sao-paulo/': '2026-11-30',
+    '/solucoes/forro-de-gesso-para-apartamento-em-sao-paulo/': '2026-11-30',
+    '/solucoes/forro-de-gesso-tabicado-em-sao-paulo/': '2026-11-30',
+    '/solucoes/cortineiro-de-gesso-com-led-em-sao-paulo/': '2026-11-30',
+    '/solucoes/divisoria-de-drywall-para-escritorio-em-sao-paulo/': '2026-11-30',
+    '/solucoes/drywall-para-lojas-em-sao-paulo/': '2026-11-30',
+    '/solucoes/parede-de-drywall-com-isolamento-acustico-em-sao-paulo/': '2026-11-30',
+}
+
 ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', ns)
 root = ET.Element('{' + ns + '}urlset')
 for path in ['/', '/servicos/', '/solucoes/'] + [url(page) for page in PAGES]:
     item = ET.SubElement(root, '{' + ns + '}url')
     ET.SubElement(item, '{' + ns + '}loc').text = ORIGIN + path
+    if path in LAST_MODIFIED:
+        ET.SubElement(item, '{' + ns + '}lastmod').text = LAST_MODIFIED[path]
 ET.indent(root)
 ET.ElementTree(root).write(ROOT / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
 print(f'Generated {len(PAGES)} landing pages, 2 hubs and sitemap (13 URLs).')
