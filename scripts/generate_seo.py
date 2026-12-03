@@ -33,6 +33,92 @@ SEO_TITLES = {
 }
 
 
+# Search-intent content by existing URL; no new landing pages.
+SEARCH_INTENT = {
+  "servicos/gesseiro-em-sao-paulo": [
+    "Serviço de gesseiro: orçamento e contratação",
+    "Para contratar um gesseiro em São Paulo, separe o serviço de teto, parede e acabamento. Em reformas de apartamentos, informe se há móveis, piso acabado ou restrições do condomínio. Em imóveis comerciais, indique a data de entrega e as áreas que precisam permanecer acessíveis.",
+    "Como comparar o preço do gesseiro",
+    "Forros costumam ser medidos em metros quadrados; sancas e cortineiros podem ser medidos em metros lineares. Peça que a proposta discrimine material, mão de obra, proteção do ambiente e acabamento contratado."
+  ],
+  "servicos/drywall-em-sao-paulo": [
+    "Instalação de drywall: preço por m² e orçamento",
+    "Para comparar o preço do drywall instalado, diferencie parede, divisória e forro. Uma parede com abertura de porta, reforço para mobiliário ou tratamento acústico requer uma composição diferente de uma parede simples. Informe comprimento, altura e quantidade de aberturas.",
+    "Material e mão de obra",
+    "Confira se o orçamento inclui perfis, chapas, fixações, tratamento de juntas e montagem. Pintura, elétrica e isolamento devem ter escopo explícito. Compare propostas pela mesma composição, não apenas pelo valor por metro quadrado."
+  ],
+  "servicos/forro-de-gesso-em-sao-paulo": [
+    "Rebaixamento de teto e preço do forro de gesso por m²",
+    "O orçamento de instalação de forro depende da área, altura de montagem, tipo de sistema e recortes. Um teto liso sem interferências é diferente de um projeto com sancas, cortineiros, iluminação embutida e acesso a equipamentos.",
+    "Forro de gesso ou forro de drywall?",
+    "A escolha depende das condições do teto e do acabamento desejado. Envie fotos do teto existente e indique o pé-direito, pontos de luz e dutos. Confirme na proposta o tratamento de juntas e a etapa em que a superfície será entregue."
+  ],
+  "servicos/sanca-de-gesso-em-sao-paulo": [
+    "Sanca aberta, fechada ou invertida",
+    "A sanca aberta pode acomodar iluminação indireta; a fechada cria um volume sem abertura aparente; a invertida pode produzir um efeito de luz junto à parede. A geometria precisa ser compatível com o pé-direito e o projeto elétrico.",
+    "Preço da sanca de gesso com LED",
+    "O comprimento em metros lineares, os cantos, o desenho e a integração com o forro alteram o orçamento. Informe se deseja fita LED, spots ou apenas a estrutura de gesso. Confirme separadamente o fornecimento e a instalação elétrica."
+  ],
+  "solucoes/forro-de-gesso-para-apartamento-em-sao-paulo": [
+    "Forro de gesso para sala, quarto e cozinha",
+    "Em apartamentos, o rebaixamento pode organizar iluminação, ocultar instalações e integrar cortineiros. Antes de definir alturas, confira vigas, tubulações, ar-condicionado e regras do condomínio. Em áreas sujeitas à umidade, o sistema deve ser especificado para as condições de uso.",
+    "Orçamento por ambiente",
+    "Envie medidas de cada cômodo e fotos do teto atual. Informe se a reforma será feita com o imóvel ocupado, se há marcenaria instalada e quais luminárias pretende utilizar. Esses dados ajudam a separar a montagem do acabamento e de serviços complementares."
+  ],
+  "solucoes/forro-de-gesso-tabicado-em-sao-paulo": [
+    "Forro tabicado: acabamento e linha de sombra",
+    "O forro tabicado cria um afastamento visual entre teto e parede. O detalhe exige alinhamento do perímetro, compatibilidade com os revestimentos verticais e planejamento dos encontros com portas, armários e cortineiros.",
+    "Preço do forro tabicado instalado",
+    "Além da metragem do teto, considere o comprimento do perímetro, os recortes e os encontros especiais. Envie planta ou desenho com as medidas para avaliar o acabamento desejado e comparar o orçamento com um forro liso convencional."
+  ],
+  "solucoes/cortineiro-de-gesso-com-led-em-sao-paulo": [
+    "Cortineiro embutido com iluminação indireta",
+    "O cortineiro precisa acomodar trilho, tecido e espaço de movimentação da cortina. Quando há LED, devem ser previstos o posicionamento da luz, a alimentação elétrica e o acesso para manutenção da fonte.",
+    "Preço do cortineiro de gesso por metro",
+    "Informe a largura da janela, o tipo de cortina, a profundidade disponível e se existe forro pronto. O orçamento deve distinguir o detalhe em gesso dos componentes de iluminação e do trabalho elétrico."
+  ],
+  "solucoes/divisoria-de-drywall-para-escritorio-em-sao-paulo": [
+    "Divisórias corporativas para salas e escritórios",
+    "A divisão de um escritório deve considerar circulação, portas, privacidade das reuniões e passagem de instalações. Para salas de atendimento e reunião, a configuração da parede e os encontros com teto e piso influenciam o desempenho acústico.",
+    "Orçamento de divisória de drywall instalada",
+    "Envie a planta do escritório, alturas, número de portas e necessidade de reforço para telas ou armários. Se a empresa estiver funcionando, informe horários disponíveis e áreas que precisam permanecer livres durante a obra."
+  ],
+  "solucoes/drywall-para-lojas-em-sao-paulo": [
+    "Instalação de drywall para lojas, franquias e shopping centers",
+    "Na implantação de uma unidade comercial, paredes e forros devem acompanhar o layout aprovado, a comunicação visual, a iluminação e o mobiliário. Informe o manual da franquia e as exigências do shopping antes de definir o escopo.",
+    "Orçamento para implantação de ponto comercial",
+    "Separe áreas de venda, estoque, provadores e ambientes técnicos no projeto. Informe a data prevista de inauguração e a sequência das demais equipes. A proposta deve indicar o que está incluído na montagem, no acabamento e nos reforços."
+  ],
+  "solucoes/parede-de-drywall-com-isolamento-acustico-em-sao-paulo": [
+    "Drywall acústico: chapas, lã mineral e vedação",
+    "O isolamento de uma parede de drywall depende da composição completa, incluindo número de chapas, perfis, preenchimento e vedação das juntas. Lã mineral pode fazer parte do sistema, mas não determina sozinha o desempenho final.",
+    "Preço da parede de drywall com isolamento acústico",
+    "Informe o tipo de ruído, o uso dos ambientes e as dimensões da parede. Portas, forros e passagens de instalações podem limitar o isolamento. Não compare propostas apenas pela espessura da parede: peça a composição e os requisitos de desempenho previstos."
+  ],
+  "servicos": [
+    "Empresa de gesso e drywall: como pedir orçamento",
+    "Se você procura instalação de gesso ou drywall em São Paulo, escolha primeiro a aplicação: teto, parede, divisória ou acabamento decorativo. Envie fotos, bairro e medidas para orientar a proposta.",
+    "Preço instalado e escopo",
+    "Forros e paredes geralmente são orçados por área; detalhes lineares podem ter outra unidade de medida. Confira material, mão de obra e acabamento para comparar serviços equivalentes."
+  ],
+  "solucoes": [
+    "Soluções para reformas residenciais e obras comerciais",
+    "O projeto define a solução: forros e iluminação em apartamentos, divisórias e privacidade em escritórios, paredes e acabamentos alinhados ao padrão de lojas e franquias.",
+    "Planejamento de instalação",
+    "Informe o uso do imóvel, a localização, as dimensões, as restrições de acesso e o prazo pretendido. A escolha do sistema deve considerar as instalações existentes e as necessidades de acabamento."
+  ]
+}
+
+
+def intent_markup(path):
+    heading, intro, subheading, detail = SEARCH_INTENT[path.strip('/')]
+    return f'''<section class="buying-guide" aria-labelledby="contratacao">
+  <h2 id="contratacao">{e(heading)}</h2>
+  <p>{e(intro)}</p>
+  <div class="topic"><h3>{e(subheading)}</h3><p>{e(detail)}</p></div>
+</section>'''
+
+
 def url(page):
     return f'/{page.group}/{page.slug}/'
 
@@ -210,6 +296,7 @@ for page in PAGES:
   </div>
   {quote_box(page.title, page.quote_details)}
 </div>
+{intent_markup(path)}
 {faq_block(questions, page.title)}
 <section class="related" aria-labelledby="relacionados">
   <h2 id="relacionados">Veja também para esta obra</h2>
@@ -261,6 +348,7 @@ for group, (label, title, description, image) in GROUPS.items():
   </section>
   {quote_box(title, ('Bairro e tipo de obra', 'Fotos e medidas aproximadas', 'Prazo desejado ou planta, se houver'))}
 </div>
+{intent_markup(path)}
 {faq_block(GROUP_FAQ[group], title)}'''
     collection = {
         '@type': 'ItemList', '@id': ORIGIN + path + '#itens', 'name': title,
@@ -274,18 +362,18 @@ for group, (label, title, description, image) in GROUPS.items():
 # Dates of the last significant published update for each URL.
 LAST_MODIFIED = {
     '/': '2026-11-30',
-    '/servicos/': '2026-11-30',
-    '/solucoes/': '2026-11-30',
-    '/servicos/gesseiro-em-sao-paulo/': '2026-11-30',
-    '/servicos/drywall-em-sao-paulo/': '2026-11-30',
-    '/servicos/forro-de-gesso-em-sao-paulo/': '2026-11-30',
-    '/servicos/sanca-de-gesso-em-sao-paulo/': '2026-11-30',
-    '/solucoes/forro-de-gesso-para-apartamento-em-sao-paulo/': '2026-11-30',
-    '/solucoes/forro-de-gesso-tabicado-em-sao-paulo/': '2026-11-30',
-    '/solucoes/cortineiro-de-gesso-com-led-em-sao-paulo/': '2026-11-30',
-    '/solucoes/divisoria-de-drywall-para-escritorio-em-sao-paulo/': '2026-11-30',
-    '/solucoes/drywall-para-lojas-em-sao-paulo/': '2026-11-30',
-    '/solucoes/parede-de-drywall-com-isolamento-acustico-em-sao-paulo/': '2026-11-30',
+    '/servicos/': '2026-12-03',
+    '/solucoes/': '2026-12-03',
+    '/servicos/gesseiro-em-sao-paulo/': '2026-12-03',
+    '/servicos/drywall-em-sao-paulo/': '2026-12-03',
+    '/servicos/forro-de-gesso-em-sao-paulo/': '2026-12-03',
+    '/servicos/sanca-de-gesso-em-sao-paulo/': '2026-12-03',
+    '/solucoes/forro-de-gesso-para-apartamento-em-sao-paulo/': '2026-12-03',
+    '/solucoes/forro-de-gesso-tabicado-em-sao-paulo/': '2026-12-03',
+    '/solucoes/cortineiro-de-gesso-com-led-em-sao-paulo/': '2026-12-03',
+    '/solucoes/divisoria-de-drywall-para-escritorio-em-sao-paulo/': '2026-12-03',
+    '/solucoes/drywall-para-lojas-em-sao-paulo/': '2026-12-03',
+    '/solucoes/parede-de-drywall-com-isolamento-acustico-em-sao-paulo/': '2026-12-03',
 }
 
 ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
