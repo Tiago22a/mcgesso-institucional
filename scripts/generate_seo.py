@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 
 from seo_common import BUSINESS_ID, ORIGIN, PHONE, metadata, structured
 from seo_content import BUYING_GUIDES, PAGES
+from blog_paths import BLOG_LAST_MODIFIED
 
 ROOT = Path(__file__).resolve().parents[1]
 BY_SLUG = {page.slug: page for page in PAGES}
@@ -190,7 +191,7 @@ def render(title, description, lead, path, image, content, crumbs, graph, seo_ti
 <header class="site-header">
   <div class="wrap masthead">
     <a class="brand" href="/">{logo}<span>MC GESSO</span></a>
-    <nav class="main-nav" aria-label="Menu principal">{nav}<a href="/#portfolio">Portfólio</a></nav>
+    <nav class="main-nav" aria-label="Menu principal">{nav}<a href="/blog/">Blog</a><a href="/#portfolio">Portfólio</a></nav>
     <a class="header-quote" href="{whatsapp(title)}">WhatsApp</a>
   </div>
 </header>
@@ -376,14 +377,16 @@ LAST_MODIFIED = {
     '/solucoes/parede-de-drywall-com-isolamento-acustico-em-sao-paulo/': '2026-12-03',
 }
 
+LAST_MODIFIED.update(BLOG_LAST_MODIFIED)
+
 ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', ns)
 root = ET.Element('{' + ns + '}urlset')
-for path in ['/', '/servicos/', '/solucoes/'] + [url(page) for page in PAGES]:
+for path in ['/', '/servicos/', '/solucoes/'] + [url(page) for page in PAGES] + list(BLOG_LAST_MODIFIED):
     item = ET.SubElement(root, '{' + ns + '}url')
     ET.SubElement(item, '{' + ns + '}loc').text = ORIGIN + path
     if path in LAST_MODIFIED:
         ET.SubElement(item, '{' + ns + '}lastmod').text = LAST_MODIFIED[path]
 ET.indent(root)
 ET.ElementTree(root).write(ROOT / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
-print(f'Generated {len(PAGES)} landing pages, 2 hubs and sitemap (13 URLs).')
+print(f'Generated {len(PAGES)} landing pages, 2 hubs and sitemap ({13 + len(BLOG_LAST_MODIFIED)} URLs).')

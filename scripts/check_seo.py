@@ -6,6 +6,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from seo_common import ORIGIN
+from blog_paths import BLOG_LAST_MODIFIED
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -19,7 +20,8 @@ class Page(HTMLParser):
 
 def norm(t): return re.sub(r'\s+',' ',t).strip()
 urls=[n.text for n in ET.parse(ROOT/'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-assert len(urls)==len(set(urls))==13
+assert len(urls)==len(set(urls))==13+len(BLOG_LAST_MODIFIED)
+assert all(ORIGIN + path in urls for path in BLOG_LAST_MODIFIED)
 files=[p for p in ROOT.glob('**/index.html') if not any(part in {'dist', 'node_modules', '.git', '.openai'} for part in p.relative_to(ROOT).parts)]
 assert len(files)==len(urls), 'Unlisted page in sitemap'
 titles=[]; descriptions=[]
