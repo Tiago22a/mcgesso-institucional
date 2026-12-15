@@ -181,7 +181,7 @@ def render(title, description, lead, path, image, content, crumbs, graph, seo_ti
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 {metadata((seo_title or title) + ' | MC Gesso', description, path)}
-<link rel="icon" type="image/webp" href="/assets/services/logo.webp" />
+<link rel="icon" type="image/svg+xml" sizes="any" href="/assets/brand/favicon.svg" />
 <link rel="preload" href="/assets/services/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="/assets/css/services.css" />
 {structured({'@context':'https://schema.org','@graph':[breadcrumbs]+graph})}
